@@ -15,5 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I am Andi. Passionate about IT, Cloud & k8s and a Software Engineer at Dynatrace and also currently doing my Master's at HCW. 
+I am Andi. Passionate about IT, Cloud & k8s and a Software Engineer at Dynatrace. 
+Currently also doing my Master's at HCW in Software Design and Engineering. 
 
